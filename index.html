@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plumber&#x27;s Night Shift</title>
+<meta name="description" content="Turn the pipes so water from one pump reaches every house on the network. Bigger towns, wrap-around pipes and power cuts included.">
+<meta property="og:title" content="Plumber&#x27;s Night Shift">
+<meta property="og:description" content="Turn the pipes so water from one pump reaches every house on the network. Bigger towns, wrap-around pipes and power cuts included.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/plumbers-night/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/plumbers-night/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E4D64">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section><h1>Plumber’s Night Shift</h1><p>Tap a tile to turn it. Every house needs water from the yellow pump, with no pipe left dry.</p><div class="b"><select id="z" aria-label="Size"><option value="5">Small street</option><option value="7" selected>Village</option><option value="9">Town</option><option value="12">City</option></select><select id="m" aria-label="Mode"><option value="0">Plain</option><option value="1">Pipes wrap round edges</option><option value="2">Power cut</option></select><button id="n">New network</button><button id="h">Fix one tile</button></div><div id="s" aria-live="polite"></div></section><main id="g" aria-label="Pipe grid"></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
